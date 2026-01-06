@@ -1,0 +1,135 @@
+.home{
+    flex-direction: column;
+    height: 80vh;
+}
+nav #icon{
+    display: block;
+}
+
+nav ul{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    top: 80px;
+    left: -100%;
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.contact *{
+    margin-top: 5vh;
+    width: 70vw;
+    margin: auto;
+}
+nav a{
+    display: none;
+}
+nav a.active{
+    display: block;
+}
+nav li{
+    display: block;
+    margin: 5px 0;
+    line-height: 10px;
+}
+nav ul li {
+    padding: 3px 1px;
+}
+th{
+    padding: 8px;
+}
+td{
+    padding: 4px;
+}
+td img {
+    max-width: 75px;
+}
+ul.show{
+    left: 0;
+    display: grid;;
+}
+
+
+
+.selfpromotion .fiverr img{
+    height: 150px;
+    width: 150px;
+    margin: auto;
+}
+.home img {
+    overflow: hidden;
+    height: 30vh;
+    border-radius: 50%;
+}
+nav ul li a {
+    margin: 5px;
+    padding: 6px;
+}
+.home span{
+    font-size: 41px;
+}
+.selfpromotion {
+    margin: 5vh;
+    text-align: center;
+}
+
+.home .shortabout{
+    text-align: center;
+}
+
+.home .shortabout .front-link {
+    padding: 9px;
+}
+table {
+    width: 100%;
+}
+.contact {
+    flex-direction: column;
+}
+
+    .contact #contlink {
+
+        margin: 2vh;}
+.contact #conthead {
+    padding: 38px;
+    text-align: center;
+    margin: 3vh;
+}
+.selfpromotion .yt a {
+    font-size: 33px;
+}
+.selfpromotion .fiverr h1 {
+    font-size: 28px;
+}
+.selfpromotion .fiverr p{
+    text-align: center;
+}
+.fiverr-seller-widget .fiverr-seller-content {
+    width: 162px;
+    margin-left: -9vh;
+}
+.ending img {
+    height: 15vh;
+    margin: 0;
+}
+
+.ending{
+    justify-content: space-around;
+    height: 20vh;
+}
+.ending h2 {
+    font-size: 24px;
+}
+
+
+.contact .contlink {
+    padding: 21px;
+    text-align: center;
+}
+.selfpromotion .fiverr {
+    flex-direction: column;
+}
+.wrapper{
+    display: none;
+}
